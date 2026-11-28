@@ -850,6 +850,93 @@ a.project-card:hover .project-visual,
     line-height: 1;
 }
 
+.visual-style {
+    background:
+        radial-gradient(ellipse at 86% 86%, rgb(183 136 84 / 26%), transparent 52%),
+        linear-gradient(to right, rgb(26 26 25 / 5%) 1px, transparent 1px),
+        linear-gradient(to bottom, rgb(26 26 25 / 5%) 1px, transparent 1px),
+        #eae6dc;
+    background-size: auto, 22px 22px, 22px 22px, auto;
+    color: #1f1e1b;
+}
+
+.visual-style .project-tag,
+.visual-style .visual-arrow {
+    color: #3e3c36;
+}
+
+.visual-style .tag-dot {
+    background: #556041;
+}
+
+.visual-style .visual-title {
+    top: 66px;
+    font-size: 24px;
+}
+
+.visual-style .upcoming-label {
+    max-width: calc(100% - 140px);
+    color: #6b675d;
+}
+
+.visual-blueprint-card {
+    position: absolute;
+    right: 14px;
+    bottom: -10px;
+    display: flex;
+    width: 118px;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 9px 14px;
+    border: 1px solid rgb(26 26 25 / 14%);
+    border-radius: 9px;
+    background: rgb(252 251 248 / 95%);
+    box-shadow: 0 10px 24px rgb(34 31 24 / 15%);
+    transform: rotate(-5deg);
+}
+
+.bp-spec {
+    color: #78746a;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 7px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+}
+
+.bp-swatches {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+}
+
+.bp-swatches span {
+    display: block;
+    aspect-ratio: 1;
+    border: 1px solid rgb(0 0 0 / 12%);
+    border-radius: 5px;
+}
+
+.bp-bar {
+    display: flex;
+    height: 7px;
+    overflow: hidden;
+    border: 1px solid rgb(0 0 0 / 10%);
+    border-radius: 99px;
+}
+
+.bp-bar span {
+    display: block;
+    height: 100%;
+}
+
+.bp-foot {
+    color: #5c5951;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 6.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+
 .upcoming-mark {
     position: absolute;
     top: 60px;
@@ -1539,13 +1626,15 @@ a.project-card:hover .project-visual,
         flex-basis: calc((100% - 19px) / 2);
     }
 
-    .visual-extension .visual-title {
+    .visual-extension .visual-title,
+    .visual-style .visual-title {
         font-size: 22px;
     }
 
-    .visual-tabstrip {
+    .visual-tabstrip,
+    .visual-blueprint-card {
         right: 12px;
-        width: 102px;
+        width: 106px;
     }
 
     .resume-section {
@@ -1639,15 +1728,17 @@ a.project-card:hover .project-visual,
         font-size: 30px;
     }
 
-    .visual-extension .visual-title {
+    .visual-extension .visual-title,
+    .visual-style .visual-title {
         top: 68px;
         left: 25px;
         font-size: 26px;
     }
 
-    .visual-tabstrip {
+    .visual-tabstrip,
+    .visual-blueprint-card {
         right: 18px;
-        width: 118px;
+        width: 120px;
     }
 
     .project-page {
