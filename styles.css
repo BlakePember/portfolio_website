@@ -249,19 +249,6 @@ a:focus-visible {
     color: var(--green);
 }
 
-.button-disabled {
-    border: 1px dashed var(--line);
-    background: var(--surface);
-    color: var(--muted);
-    cursor: not-allowed;
-    font-weight: 550;
-    user-select: none;
-}
-
-.button-disabled:hover {
-    transform: none;
-}
-
 .text-link {
     color: var(--ink);
     font-size: 13px;
@@ -754,7 +741,7 @@ a.project-card:hover .project-visual,
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 8px 12px;
+    gap: 8px 16px;
     margin-top: 10px;
     padding-inline: 2px;
 }
@@ -766,21 +753,12 @@ a.project-card:hover .project-visual,
     transition: color 160ms ease;
 }
 
-.card-meta-link:hover {
-    color: var(--green);
+.card-meta-link span {
+    padding-left: 2px;
 }
 
-.store-badge {
-    display: inline-flex;
-    align-items: center;
-    padding: 3px 8px;
-    border: 1px dashed var(--line);
-    border-radius: 30px;
-    background: var(--surface);
-    color: var(--muted);
-    font-size: 10px;
-    font-weight: 550;
-    cursor: default;
+.card-meta-link:hover {
+    color: var(--green);
 }
 
 .visual-upcoming {
